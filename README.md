@@ -6,6 +6,8 @@ builds that idea, measures it, and shows where it breaks.
 **Short answer:** on paper it needs far fewer lookups. In practice it isn't faster today. Ordinary code won at every
 size timed here.
 
+*Original work: May 2026.*
+
 ![Results](figure.png)
 
 ## How it works
@@ -53,5 +55,9 @@ python run_all.py --skip-benchmarks  # tests plus the figure
 `GETTING_STARTED.md` covers the rest, and `paper.md` has the full method and numbers.
 
 ## How it was made
+
+The project is from May 2026, and all four IBM hardware runs were on May 24, 2026. In December 2026 I made this copy to
+publish: I removed my IBM account ID, corrected some wording and redrew the chart. Redrawing it re-measured the timings, which
+came out about the same.
 
 Claude, Anthropic's AI model, wrote the code and the paper draft under my direction.

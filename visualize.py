@@ -153,7 +153,7 @@ def plot_speedup_curve(sizes, threshold=0.01, seed=42, ax=None, csv_path='result
 
     if synth or epss:
         ax.set_title(f"Quantum query-complexity speedup vs classical brute force\n"
-                     f"(threshold = {threshold}, mean ± std across 15 seeds per size)",
+                     f"(threshold = {threshold}, mean ± std across 8 to 15 seeds per size)",
                      fontsize=11)
         ax.set_yscale('log')
         ax.set_xlabel('Number of nodes in attack graph', fontsize=11)
@@ -256,7 +256,8 @@ def plot_hardware_calibration(ax=None):
 
     Visualizes the iter-25 finding that the multiplicative gate-error model
     (p_2q = 0.0035 calibrated from iter-22) holds at 39 ECR but breaks
-    progressively at higher depth — the T1/T2 decoherence signature.
+    progressively at higher depth. That is consistent with T1/T2 decoherence, but four
+    single runs are too few to confirm it.
     """
     import math
     if ax is None:
@@ -292,12 +293,12 @@ def plot_hardware_calibration(ax=None):
 
     # Highlight breakdown region
     ax.axvspan(50, 200, alpha=0.1, color='orange',
-               label='Model-breakdown region (T1/T2 dominant)')
+               label='Where the simple error model stops fitting')
 
     ax.set_xlabel('ECR gates in transpiled circuit (log scale)', fontsize=11)
     ax.set_ylabel('P(measure marked state)', fontsize=11)
     ax.set_title('Real-hardware calibration: measured vs multiplicative noise prediction\n'
-                 'Effective p_2q doubles between 39 and 113 ECR — T1/T2 decoherence signature',
+                 'Effective p_2q doubles between 39 and 113 ECR (one run per point, cause not confirmed)',
                  fontsize=11)
     ax.legend(loc='upper right', fontsize=9)
     ax.grid(True, alpha=0.3, which='both')
@@ -462,7 +463,7 @@ def make_all_plots(n_nodes=10, threshold=0.01, seed=42, save_to=None,
     fig = plt.figure(figsize=(17, height))
     height_ratios = [1] * n_rows
     gs = fig.add_gridspec(n_rows, 2, height_ratios=height_ratios,
-                          hspace=0.4, wspace=0.25)
+                          hspace=0.4, wspace=0.25, top=1 - 1.3 / height)
 
     ax1 = fig.add_subplot(gs[0, 0])
     plot_attack_graph(ag, threshold=threshold, ax=ax1)
@@ -500,7 +501,7 @@ def make_all_plots(n_nodes=10, threshold=0.01, seed=42, save_to=None,
             plot_hardware_calibration(ax=ax8)
 
     fig.suptitle("Quantum Amplitude Amplification on CVE-Weighted Attack Graphs",
-                 fontsize=14, weight='bold', y=0.995)
+                 fontsize=14, weight='bold', y=1 - 0.3 / height)
 
     if save_to:
         plt.savefig(save_to, dpi=130, bbox_inches='tight', facecolor='white')
