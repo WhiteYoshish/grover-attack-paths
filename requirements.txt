@@ -1,0 +1,7 @@
+qiskit>=2.4
+qiskit-aer>=0.17
+networkx>=3.0
+numpy>=1.24
+matplotlib>=3.7
+# only needed for hardware.py --submit:
+# qiskit-ibm-runtime

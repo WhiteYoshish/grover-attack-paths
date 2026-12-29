@@ -1,0 +1,33 @@
+{
+  "backend": "ibm_marrakesh",
+  "created": "2026-05-24T14:19:40.035602Z",
+  "estimated_running_time_seconds": 2.409426236,
+  "id": "d89ghutg7okc73eolhh0",
+  "cost": 600,
+  "params": {
+    "options": {},
+    "pubs": [
+      [
+        {
+          "__type__": "QuantumCircuit",
+          "__value__": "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"
+        },
+        {
+          "__value__": "eJyb7BfqGxDJyFDGUK2eklqcXKRupaBuk2ahrqOgnpZfVFKUmBefX5SSChJ3S8wpTgWKF2ckFqQC+RoGOpo6CrUKFAAuAFOzG1s=",
+          "__type__": "ndarray"
+        },
+        1024
+      ]
+    ],
+    "support_qiskit": true,
+    "version": 2
+  },
+  "program": {
+    "id": "sampler"
+  },
+  "state": {
+    "status": "Completed"
+  },
+  "status": "Completed",
+  "user_id": "REMOVED"
+}

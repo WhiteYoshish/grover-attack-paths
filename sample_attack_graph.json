@@ -1,0 +1,46 @@
+{
+  "start": 0,
+  "target": 5,
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "probability": 0.45
+    },
+    {
+      "source": 0,
+      "target": 2,
+      "probability": 0.32
+    },
+    {
+      "source": 1,
+      "target": 3,
+      "probability": 0.65
+    },
+    {
+      "source": 1,
+      "target": 4,
+      "probability": 0.18
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "probability": 0.41
+    },
+    {
+      "source": 2,
+      "target": 4,
+      "probability": 0.27
+    },
+    {
+      "source": 3,
+      "target": 5,
+      "probability": 0.55
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "probability": 0.38
+    }
+  ]
+}

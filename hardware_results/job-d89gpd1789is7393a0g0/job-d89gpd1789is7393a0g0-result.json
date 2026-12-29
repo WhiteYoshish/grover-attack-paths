@@ -1,0 +1,75 @@
+{
+  "__type__": "PrimitiveResult",
+  "__value__": {
+    "pub_results": [
+      {
+        "__type__": "SamplerPubResult",
+        "__value__": {
+          "data": {
+            "__type__": "DataBin",
+            "__value__": {
+              "field_names": [
+                "meas"
+              ],
+              "field_types": [
+                "<class 'qiskit.primitives.containers.bit_array.BitArray'>"
+              ],
+              "shape": [],
+              "fields": {
+                "meas": {
+                  "__type__": "BitArray",
+                  "__value__": {
+                    "array": {
+                      "__type__": "ndarray",
+                      "__value__": "eJydUztuVEEQnP+vZ7qusNmC5AAjIg5ABiIhIEIWXkSAMLKBBDgFF6Z6nk/AW6395tNV1dW1f9+8e/32vXc/3a/z7eXh4/355en8+8f1+ep0/nR3//3+5uuHu/vbi+2/uvnycOH+w+ebbxeun1w/e/7i6nT99Or05/R/z2hRUykZE+hDWwxVUdWDj/ItOMX0XW294NAFEIdYOtcLAz7xpKtUbvKL2itaLUhgzdx1BgXW8hGFjLAXmyIrlqJjZP7DEjjiTkTJVulQSXpQ76ehThZq8w0SSN2D6oobmZ99sxXjCxj9oEjLsZM+4WTgsQ+2VPjuKsIuygjTyhAEWdAmLcCQHt3gy0oFPfN0LLbl9LGmQxbVux64OzAc/0iKkrZQF2I19rJxc+NhIHN2cvRSl7jDmaZi0o1Fc2XLEb5CZVVviPuyD9kEEFHIs7UFW2XNiIN3aqEt5dErT1B6Y+UEbMFxLzn2JitnuzRCYXUhAFVp9PHRX6FTB0hC2XRKb0YxJxtWEDukjSaFh9WYRYdNvLK4WOsY0VBpsM2VLWGmaZ4H67cnWsFKJ2UFhD4O+zN8kCMswbqnCY6JxOwLEkNbumblQGuy0ToLVlkEioyM1+ApLAVneaHJbQj9QzwiEzmxyaUyzmSInGBqRwuBCa5p5Lh0MLhbCTsn4850odVzZxZStzv2uMMrryVHA2SZLg7BEs1bhTGQeXiZMsdMSrXgdh2rMf782QwTbnEPHJJKieSNDqXQfUPvq9fCEWnjAR2A9j0OZpFpGX6JqI82FOqmVj+sNfUmsiaCUggdoV5T2CxepGSwOQPfLQx0ibt25R+fZUdg"
+                    },
+                    "num_bits": 4
+                  }
+                }
+              }
+            }
+          },
+          "metadata": {
+            "circuit_metadata": {}
+          }
+        }
+      }
+    ],
+    "metadata": {
+      "execution": {
+        "execution_spans": {
+          "__type__": "ExecutionSpans",
+          "__value__": {
+            "spans": [
+              {
+                "__type__": "DoubleSliceSpan",
+                "__value__": {
+                  "start": {
+                    "__type__": "datetime",
+                    "__value__": "2026-05-24T14:35:34.218561"
+                  },
+                  "stop": {
+                    "__type__": "datetime",
+                    "__value__": "2026-05-24T14:35:35.366607"
+                  },
+                  "data_slices": {
+                    "0": [
+                      [
+                        1024
+                      ],
+                      0,
+                      1,
+                      0,
+                      1024
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "version": 2
+    }
+  }
+}

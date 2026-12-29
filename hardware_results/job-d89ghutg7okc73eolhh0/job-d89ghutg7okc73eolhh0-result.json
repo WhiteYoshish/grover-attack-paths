@@ -1,0 +1,75 @@
+{
+  "__type__": "PrimitiveResult",
+  "__value__": {
+    "pub_results": [
+      {
+        "__type__": "SamplerPubResult",
+        "__value__": {
+          "data": {
+            "__type__": "DataBin",
+            "__value__": {
+              "field_names": [
+                "meas"
+              ],
+              "field_types": [
+                "<class 'qiskit.primitives.containers.bit_array.BitArray'>"
+              ],
+              "shape": [],
+              "fields": {
+                "meas": {
+                  "__type__": "BitArray",
+                  "__value__": {
+                    "array": {
+                      "__type__": "ndarray",
+                      "__value__": "eJydU7FOxDAMdeLYkfiKbgXpBoqY+AA2EAsDE6q4ohsQh1pgAb6CHyaNkzRJDyFhqUns2M/vte739e3VzZ2Cd/hot8P0MLYXTfv51rWbpn3cj69j/3y/H7fDHL/sn6bBxadd/zI4/7g7PTvfNN3Jpvlq/mdH1qItjN2jfVQulF/d2biNvEPeJyUZBi34Xeq1rYwi6tp46a2ysA5FymGqdOlzIWOrhE1sTJFeiZR7ZDn1UYgUetT9S45/xXGhIDzwEBivgiqp50AA5VgnGqeaPC7MgtIrUKErRIylUBuqvwNnJ0GYMyicjI9TwtCcj4UShVmIZgciSk5WkjDg4Ep17kDikclZ6JrlixKVNcmK9iDU6pGujMPCoBJEQKWEMichyjVS3jqAG/kJClxfxO6qkGJTgSWWwdYRJ2MKhTwO6EAQ5gN+kbX64VbGB+bRj5tG+wPX6TUx"
+                    },
+                    "num_bits": 3
+                  }
+                }
+              }
+            }
+          },
+          "metadata": {
+            "circuit_metadata": {}
+          }
+        }
+      }
+    ],
+    "metadata": {
+      "execution": {
+        "execution_spans": {
+          "__type__": "ExecutionSpans",
+          "__value__": {
+            "spans": [
+              {
+                "__type__": "DoubleSliceSpan",
+                "__value__": {
+                  "start": {
+                    "__type__": "datetime",
+                    "__value__": "2026-05-24T14:19:50.502146"
+                  },
+                  "stop": {
+                    "__type__": "datetime",
+                    "__value__": "2026-05-24T14:19:51.649882"
+                  },
+                  "data_slices": {
+                    "0": [
+                      [
+                        1024
+                      ],
+                      0,
+                      1,
+                      0,
+                      1024
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "version": 2
+    }
+  }
+}

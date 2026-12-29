@@ -1,0 +1,33 @@
+{
+  "backend": "ibm_marrakesh",
+  "created": "2026-05-24T14:05:05.581393Z",
+  "estimated_running_time_seconds": 2.2127508,
+  "id": "d89gb4as46sc73fajfcg",
+  "cost": 600,
+  "params": {
+    "support_qiskit": true,
+    "version": 2,
+    "options": {},
+    "pubs": [
+      [
+        {
+          "__type__": "QuantumCircuit",
+          "__value__": "eJztmGdXk1kYRZOINBXBiooK9oYVsSsCioioFBWxESNoFBAi2BDF3nvX+THzv/zg5PDuCGd0Zg2z1nyZxV0LdzbmDXnjfc65UlfdUFPdmBdJC4eCFe7q5lFBKLstlJl88FvyK8I3I8Me5+iPWDwR6433FJeUlmUVfWusLM7t6+8OD14VDqdeKrXCw15FawxMg2NhOsyAmTALZsNxcDycMPydJddEmAvz4CQ4GU6BU+E0OB3mwxlwJpwFC+BsOAfOhYWwCM6D8+ECuBAugovhErgULoPL4QpYDFfCVXA1XAPXwnWwBK6HpXAD3Ag3wc1wC9wKt8HtcAcsgzthOayAlXAX3A2r4B5YDffCGrgP1sL98AA8COtgPWyAjfAQPAyPwCZ4FDbDY/A4PAFPwlOwBUbhaRiDZ2ArbINn4TkYh+fhBdgOO2AnvAi7YGoeE/AS7IG98DK8Aq/Ca/A67IM3YD+8CW/BAXgb3oF34T14Hz6AD+Ej+Bg+gU/hM/gcvoAv4Sv4Gr6Bb+E7+B5+gB/hJ/gZfoFfY0q0SCgt3NEaTX2YqRU2S//ld4dWQ1NVtKdV/0ATRvDcnB/Pjfz8NF0ermj+8bpDF4T/5sXrhy5IbcPM/OLKxm9FWb+P+C7+5Q8q++8/gpHcxUjeyD+745yfP9pU1/3iLgZXeTSRiLcmht1G6oq/+pG1yT3ZmwjuI0iaEVyREwueE1R58ut7cvH2IoMF/yWUEY52xuLt7dHvo2t0ja7R9T9Z3UGtJ/8D8+e/ISgzCD5ydJhGXMe4prmOdU13zXDNdM1yzXYd5zredbADulNFEBSdPSHHdaJrrmue6yTXya5TXKe6TnOd7prvOsN1puss1wLX2a5zXOe6FroWuc5zne+6wHWh6yLXxa5LXJe6LnNd7rrCtdh1pesq19Wua1zXuq5zLXFd71rqusF1o+sm182uW1y3um5z3e66w7XMdadruWuFa6XrLtfdrlWue1yrXfe61rjuc6113e96wPWga51rvWuDa6PrIdfDrkdcm1yPuja7HnM97nrC9aTrKdcW16jradeY6xnXVtc217Ou51zjruddL7i2u3a4drpedO1y7XZNuF5y7XHtdb3sesX1qus11+uufa43XPtdb7rech1wve16x/Wu6z3X+64PXB+6PnJ97PrE9anrM9fnri9cX7q+cn3t+sb1res71/euH1w/un5y/eyqI0TqF6/hUHAS0vFHZx4ddAZPN6HgHKPDi04sOqbobKIDhk4VOkro/KBDg04KOh7oTKCDgNpfla+eV7mr0VXj6m4VdmEoqGb1sUpYzau6VceqWNWmqlD1pspSDalaVBeqANV6qjr1m0pNTab6UmepqNROqiT1kMpHjaOaUbeoUMpCQXWoL1QSagbVgTpAwa+0V8Qr1xXmSnDFtrJaAa1UVhQrfxW6SlrFqzJVQar0VGQqJxWOSkTFoLJPgdcSCqJNeaYQU3IprpRRCialkSJIuaOwUcIoVpQlChClhqJC+aBQUBJo/DXzGnRNt0Zac6zh1cRqTDWbGsiBUDB6mjcNmSZL46QZ0uBoWjQimgsNgyZA2157XRtcu1pbWftXm1Y7VdtTe1IbUbtPW06/fPv6B/aFa/Q="
+        },
+        {
+          "__type__": "ndarray",
+          "__value__": "eJyb7BfqGxDJyFDGUK2eklqcXKRupaBuk2ahrqOgnpZfVFKUmBefX5SSChJ3S8wpTgWKF2ckFqQC+RoGOpo6CrUKFAAuAFOzG1s="
+        },
+        1024
+      ]
+    ]
+  },
+  "program": {
+    "id": "sampler"
+  },
+  "state": {
+    "status": "Completed"
+  },
+  "status": "Completed",
+  "user_id": "REMOVED"
+}

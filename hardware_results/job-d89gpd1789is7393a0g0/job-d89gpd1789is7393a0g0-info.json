@@ -1,0 +1,33 @@
+{
+  "backend": "ibm_marrakesh",
+  "created": "2026-05-24T14:35:32.089444Z",
+  "estimated_running_time_seconds": 2.965068189,
+  "id": "d89gpd1789is7393a0g0",
+  "cost": 600,
+  "params": {
+    "support_qiskit": true,
+    "version": 2,
+    "options": {},
+    "pubs": [
+      [
+        {
+          "__type__": "QuantumCircuit",
+          "__value__": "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"
+        },
+        {
+          "__type__": "ndarray",
+          "__value__": "eJyb7BfqGxDJyFDGUK2eklqcXKRupaBuk2ahrqOgnpZfVFKUmBefX5SSChJ3S8wpTgWKF2ckFqQC+RoGOpo6CrUKFAAuAFOzG1s="
+        },
+        1024
+      ]
+    ]
+  },
+  "program": {
+    "id": "sampler"
+  },
+  "state": {
+    "status": "Completed"
+  },
+  "status": "Completed",
+  "user_id": "REMOVED"
+}

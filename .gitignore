@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+build/
+dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+Thumbs.db
+
+# Local IBM Quantum credentials should NEVER be in the repo — they live in
+# ~/.qiskit/qiskit-ibm.json on disk. Defense-in-depth: ignore any local copies.
+qiskit-ibm.json
+.qiskit/
+*.env
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test artifacts (results are regenerable; keep CSVs and figures in repo)
+.pytest_cache/
+.coverage
